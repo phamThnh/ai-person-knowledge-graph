@@ -35,3 +35,5 @@ build/
 lichtrinh.md
 cautruc.md
 src/main/resources/application.properties
+erd.webp
+.gitignore
